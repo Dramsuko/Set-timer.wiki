@@ -1,7 +1,7 @@
 # Set Timer アプリ 🕒
 
 Windows 用の軽量タイマーアプリです。指定した時間後に音で通知し、作業 <-> 休憩を促します。  
-※概要：Work timer -> last 〇秒でPre通知音 -> 休憩通知音 -> (Work pre通知音) -> Work時間、通知音  
+※概要：Work timer -> last 〇秒でPre通知音 -> 休憩通知音 -> (Work pre通知音) -> Work時間、通知音 -> (以下無限に繰り返し)
 
 
 ---
