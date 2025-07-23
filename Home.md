@@ -16,7 +16,8 @@ Windows 用の軽量タイマーアプリです。指定した時間後に音で
 - 時間指定で音を鳴らす。
 - 1セット：作業時間 -> 休憩Pre通知 -> 休憩 -> 作業時間Pre通知 -> 作業時間 -> (永遠にループ)
 - WAV ファイルによるアラーム音
-- 設定はRegistryへ保存
+- 設定はRegistryへ保存  
+	- コンピューター\HKEY_CURRENT_USER\Software\WaveFlat\SetTimer
 
 
 ---
