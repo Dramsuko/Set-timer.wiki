@@ -34,6 +34,10 @@ Windows 用の軽量タイマーアプリです。指定した時間後に音で
 ## 💡 開発メモ
 - Visual Basic (.NET Framework 8.0)
 - レジストリを使った設定保存（`RegistrySetting.vb`）
+	- レジストリPath
+		```
+		コンピューター\HKEY_CURRENT_USER\Software\WaveFlat\SetTimer
+		```
 
 
 
